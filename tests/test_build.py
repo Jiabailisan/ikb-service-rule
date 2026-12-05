@@ -7,9 +7,13 @@ class ParserTests(unittest.TestCase):
   for v in ['DOMAIN-SUFFIX,example.com','regexp:.*','*.example.com','<html>','-bad.example','a..com','a_b.com','']:
    with self.subTest(v=v),self.assertRaises(ValueError): b.parse(v)
  def test_suffix_boundary(self):
-  self.assertTrue(b.covered('a.google.com',{'google.com'}))
+  self.assertFalse(b.covered('a.google.com',{'google.com'}))
   self.assertTrue(b.covered('google.com',{'google.com'}))
   self.assertFalse(b.covered('notgoogle.com',{'google.com'}))
+ def test_preserve_explicit_child(self):
+  owners={'github.com'}
+  other={'github.com','api.github.com','assets.api.github.com'}
+  self.assertEqual({d for d in other if not b.covered(d,owners)},{'api.github.com','assets.api.github.com'})
 class IPTests(unittest.TestCase):
  def test_split_and_collapse(self):
   d=b.parse_ips('1.2.0.0/25\n1.2.0.128/25\n2001:db8::/32\n')

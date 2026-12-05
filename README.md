@@ -13,7 +13,7 @@
 | Apple | Apple 服务域名 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/apple.txt) |
 | Other | 其他海外服务及相关依赖，涵盖社交、影音、AI 等 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/other.txt) |
 
-Other 基于 `geolocation-!cn`，补充 Spotify、Telegram、YouTube 和 `category-ai-!cn`，与三个独立服务组进行覆盖去重。
+Other 基于 `geolocation-!cn`，补充 Spotify、Telegram、YouTube 和 `category-ai-!cn`，与三个独立服务组按完整域名精确去重。
 
 ## IP 订阅
 
@@ -29,7 +29,7 @@ Other 基于 `geolocation-!cn`，补充 Spotify、Telegram、YouTube 和 `catego
 
 将订阅地址填入 IKB 的域名分流、自定义 ISP 或对应 IP 分组配置，按需设置源地址和出口。IPv4、IPv6 使用各自对应的模块。
 
-域名输出采用裸域名格式，实际匹配范围以使用端为准。
+域名输出按完整主机名精确匹配设计，根域名不代表其子域。上游 `+.` 后缀条目仅输出基础域名，不自动枚举子域；显式子域完整保留。Apple 合并上游 AppleCN 的已知主机名。
 
 ## 自动更新
 

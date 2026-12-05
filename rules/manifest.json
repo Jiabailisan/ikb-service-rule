@@ -13,6 +13,10 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/apple.list",
       "sha256": "d6956f2ab76f1885a2f215b2e5f9a41b2f2c651a88288c583f4739e70d4f6188"
     },
+    "apple-cn": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/apple-cn.list",
+      "sha256": "2a6e5b0f49bd6852ae302959b96133f51833cde4bf61cc2ad12053a09087c859"
+    },
     "geolocation-!cn": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/geolocation-!cn.list",
       "sha256": "df7da0682b6f9a6f0ed65166a6def3a860f98ba9bd145228fd371128dcf987e7"
@@ -66,21 +70,26 @@
       "expected_chunks_3000": 1
     },
     "apple": {
-      "domains": 1670,
-      "sha256": "908f0bca38ddcd0e442aba2b86c2c4afb7b40f49b88697dce2d71ad9f8ab6c76",
+      "domains": 1671,
+      "sha256": "4f68e2b64293abd5388637e51962f5d4ed405af3d9fa51fdbe890a7481403ea4",
       "expected_chunks_3000": 1
     },
     "other": {
-      "domains": 24387,
-      "sha256": "016bc7118409c96a372a4e79cf32be44d347c6f30dab05977b1e456eaaa0e8da",
+      "domains": 24453,
+      "sha256": "3428b2be25018c34be777f7223ba522d9ff1479efd3292e19e88854c883099d8",
       "expected_chunks_3000": 9
     }
   },
   "coverage_audit": {
     "spotify": {
       "source_domains": 28,
-      "missing_from_base": 0,
-      "added_examples": [],
+      "missing_from_base": 4,
+      "added_examples": [
+        "adeventtracker.spotify.com",
+        "adstudio-assets.scdn.co",
+        "bloodhound.spotify.com",
+        "spotify.com.edgesuite.net"
+      ],
       "merged_into_other": true
     },
     "telegram": {
@@ -91,16 +100,34 @@
     },
     "category-ai-!cn": {
       "source_domains": 227,
-      "missing_from_base": 2,
+      "missing_from_base": 46,
       "added_examples": [
+        "ai.meta.com",
+        "aicode.googleapis.com",
+        "aida.googleapis.com",
+        "aidemos.meta.com",
+        "aisandbox-pa.googleapis.com",
+        "aistudio.google.com",
+        "antigravity-unleash.goog",
+        "antigravity.google",
+        "bard.google.com",
         "browser-intake-datadoghq.com",
-        "openai.qualtrics.com"
+        "coderabbit.gallery.vsassets.io",
+        "copilot.cloud.microsoft",
+        "copilot.microsoft.com",
+        "deepmind.google",
+        "flow.google",
+        "flow.google.com",
+        "gateway.ai.cloudflare.com",
+        "geller-pa.googleapis.com",
+        "gemini.google",
+        "gemini.google.com"
       ],
       "merged_into_other": true
     },
     "category-games": {
       "source_domains": 1081,
-      "missing_from_base": 232,
+      "missing_from_base": 239,
       "added_examples": [
         "123u.com",
         "17173.com",
@@ -127,39 +154,92 @@
     },
     "category-entertainment": {
       "source_domains": 2161,
-      "missing_from_base": 39,
+      "missing_from_base": 74,
       "added_examples": [
         "ads-pixiv.net",
+        "alibaba.cdn.steampipe.steamcontent.com",
         "amazonprimevideo.cn",
         "amazonprimevideo.com.cn",
+        "analytics.tiktok.com",
+        "bahamut.akamaized.net",
         "bluearchive-cn.com",
         "client-update.queniuqe.com",
+        "content-ause1-ur-discovery1.uplynk.com",
         "csgo.com.cn",
         "csgo.wmsj.cn",
+        "disney-portal.my.onetrust.com",
+        "disney.my.sentry.io",
         "dl.steam.clngaa.com",
         "dota2.com.cn",
         "dota2.wmsj.cn",
         "dungeonkeeper.cn",
         "dungeonkeeper.com.cn",
-        "gog.qtlglb.com",
-        "gstore.val.manlaxy.com",
-        "leagueoflegends.cn",
-        "legendofzelda.cn",
-        "legendofzelda.com.cn",
-        "lpl.com.cn",
-        "lv.queniujq.cn",
-        "mariokart.cn"
+        "egdownload.fastly-edge.com",
+        "fortnite-vod.akamaized.net"
       ],
       "merged_into_other": false
     },
     "youtube": {
       "source_domains": 178,
-      "missing_from_base": 0,
-      "added_examples": [],
+      "missing_from_base": 5,
+      "added_examples": [
+        "wide-youtube.l.google.com",
+        "youtube-ui.l.google.com",
+        "youtube.googleapis.com",
+        "youtubeembeddedplayer.googleapis.com",
+        "youtubei.googleapis.com"
+      ],
       "merged_into_other": true
     }
   },
-  "note": "Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Other excludes dedicated suffixes; not a default route.",
+  "domain_match_mode": "exact",
+  "source_semantics": {
+    "google": {
+      "exact_rows": 239,
+      "suffix_rows_degraded": 840
+    },
+    "microsoft": {
+      "exact_rows": 122,
+      "suffix_rows_degraded": 638
+    },
+    "apple": {
+      "exact_rows": 253,
+      "suffix_rows_degraded": 1420
+    },
+    "apple-cn": {
+      "exact_rows": 165,
+      "suffix_rows_degraded": 0
+    },
+    "geolocation-!cn": {
+      "exact_rows": 772,
+      "suffix_rows_degraded": 26483
+    },
+    "spotify": {
+      "exact_rows": 10,
+      "suffix_rows_degraded": 18
+    },
+    "telegram": {
+      "exact_rows": 0,
+      "suffix_rows_degraded": 21
+    },
+    "category-ai-!cn": {
+      "exact_rows": 39,
+      "suffix_rows_degraded": 188
+    },
+    "category-games": {
+      "exact_rows": 99,
+      "suffix_rows_degraded": 982
+    },
+    "category-entertainment": {
+      "exact_rows": 291,
+      "suffix_rows_degraded": 1876
+    },
+    "youtube": {
+      "exact_rows": 1,
+      "suffix_rows_degraded": 177
+    }
+  },
+  "note": "Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.",
   "ip_outputs": {
     "cn-v4.txt": {
       "cidrs": 4133,

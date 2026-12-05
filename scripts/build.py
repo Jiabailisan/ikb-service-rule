@@ -15,8 +15,8 @@ def parse(text):
     if not out: raise ValueError('Empty feed')
     return out
 def covered(domain,owners):
-    parts=domain.split('.')
-    return any('.'.join(parts[i:]) in owners for i in range(len(parts)))
+    # IKB matches explicit hostnames; parents do not cover children.
+    return domain in owners
 def parse_ips(text):
     nets=[]
     for line in text.splitlines():
@@ -33,7 +33,7 @@ def build():
     # Resolve branch once: every category comes from the same upstream commit.
     meta=json.loads(fetch('https://api.github.com/repos/MetaCubeX/meta-rules-dat/commits/meta'))
     commit=meta['sha']
-    names=['google','microsoft','apple','geolocation-!cn']
+    names=['google','microsoft','apple','apple-cn','geolocation-!cn']
     audit_names=['spotify','telegram','category-ai-!cn','category-games','category-entertainment','youtube']
     names+=audit_names
     urls={n:BASE+commit+'/geo/geosite/'+n+'.list' for n in names}
@@ -41,6 +41,7 @@ def build():
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         raw=dict(zip(urls,pool.map(fetch,urls.values())))
     sets={n:parse(raw[n].decode('utf-8')) for n in names}
+    sets['apple'].update(sets['apple-cn'])
     services=['google','microsoft','apple']
     owners=set().union(*(sets[n] for n in services))
     base_other=set(sets['geolocation-!cn'])
@@ -62,7 +63,7 @@ def build():
             if oldcount and len(sets[n])<oldcount*0.7:
                 raise ValueError('Feed shrank >30%; manual review required: '+n)
         records[n]={'domains':len(sets[n]),'sha256':hashlib.sha256(data).hexdigest(),'expected_chunks_3000':(len(sets[n])+2999)//3000}
-    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Other excludes dedicated suffixes; not a default route.'}
+    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'domain_match_mode':'exact','source_semantics':{n:{'exact_rows':sum(1 for line in raw[n].decode().splitlines() if line.strip() and not line.strip().startswith(('#','+.'))),'suffix_rows_degraded':sum(1 for line in raw[n].decode().splitlines() if line.strip().startswith('+.'))} for n in names},'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.'}
     ipdir=output/'ip'; ipdir.mkdir(exist_ok=True)
     ipsets={n:parse_ips(raw['ip-'+n].decode()) for n in ['cn','google','telegram']}
     # Validate every family before publishing any IP file. Empty IPv6 is explicit.

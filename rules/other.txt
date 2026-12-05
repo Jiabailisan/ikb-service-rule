@@ -1034,7 +1034,9 @@ ai7995.site
 ai91porn.cc
 aiaa.org
 aiasahi.jp
+aicode.googleapis.com
 aicu.cc
+aida.googleapis.com
 aidc.com.tw
 aidemos.meta.com
 aihub.top
@@ -1177,8 +1179,10 @@ airwick.sk
 airwick.tv
 airwick.us
 airwickarabia.com
+aisandbox-pa.googleapis.com
 aisejushi.com
 aishegw.com
+aistudio.google.com
 ait.org.tw
 aiv-cdn.net
 aiweiweiblog.com
@@ -1743,6 +1747,8 @@ anthemthegame.com
 anthonycalzadilla.com
 anthropic.com
 anthropic.team
+antigravity-unleash.goog
+antigravity.google
 antiphishing.nl
 antiphishing.ru
 antiwave.net
@@ -2528,6 +2534,7 @@ banorte.com
 baraero.com
 baramangaonline.com
 baranky.com
+bard.google.com
 barefootnetworks.com
 barelist.com
 bareporno.com
@@ -3958,6 +3965,7 @@ byabcde.com
 byapis.com
 byapps.net
 bybdc6.com
+bybit-exchange.github.io
 bybit-global.com
 bybit.ada.support
 bybit.biz
@@ -4710,6 +4718,7 @@ clementine-player.org
 click-sec.com
 click-url.com
 clickedu.co.uk
+client-teamviewer-com.trafficmanager.net
 climate-server.com
 cline.bot
 clinica-tibet.ru
@@ -4876,6 +4885,7 @@ codeish.io
 codeium.com
 codeiumdata.com
 coderabbit.ai
+coderabbit.gallery.vsassets.io
 codeseason.by
 codeshare.io
 codeskulptor.org
@@ -5017,6 +5027,8 @@ coolstuffinc.com
 coomer.party
 coomer.st
 coomer.su
+copilot.cloud.microsoft
+copilot.microsoft.com
 copro.pw
 copy-manga.com
 copy20.com
@@ -5502,6 +5514,7 @@ deepfreeze.eu
 deepfreeze.net
 deepfreeze.tech
 deepl.com
+deepmind.google
 deepwiki.com
 deepwiki.org
 deezer.com
@@ -5928,6 +5941,7 @@ discoins.com
 discomax.com
 disconnect.me
 discord-activities.com
+discord-attachments-uploads-prd.storage.googleapis.com
 discord.co
 discord.com
 discord.design
@@ -6959,6 +6973,7 @@ envycdp.ru
 envycrm.com
 envyday.ru
 eotarchive.org
+epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
 epicbrowser.com
 epicevents.gg
 epicgames.com
@@ -8027,6 +8042,8 @@ flog.tw
 floorp.app
 floppy-tits.com
 flow.dev
+flow.google
+flow.google.com
 flow.org
 flowfront.com
 flowfront.net
@@ -8821,14 +8838,20 @@ gekkan-bushi.com
 gelbooru.com
 gelbooru.me
 gelbooru.wjcodes.com
+geller-pa.googleapis.com
 gemfire.net
 gemfury.com
 gemini.com
+gemini.google
+gemini.google.com
+gemini.gstatic.com
 gen.lib.rus.ec
 genbank.ru
 gencraft.com
 gendai.net
 generated.photos
+generativeai.google
+generativelanguage.googleapis.com
 genetic-technologies.am
 geneticconstructor.com
 geng8cn.xyz
@@ -8968,6 +8991,7 @@ giffgaff.design
 gifnuki.com
 giga-web.jp
 gigabyte.com
+gigabyte2.azureedge.net
 gigantits.com
 gigaporn.org
 gigaxvideos.com
@@ -11848,6 +11872,8 @@ juhachibank.co.jp
 juiceced.xyz
 juicytwink.com
 jukujo-club.com
+jules.google
+jules.google.com
 julesjordan.com
 juliamiles.com
 juliamovies.com
@@ -12285,6 +12311,9 @@ la-mama.ru
 lab.skk.moe
 labiennale.org
 labo.wovs.tk
+labs.google
+labs.google.com
+labstailwind.pa.googleapis.com
 lacomics.org
 ladies.com
 ladybaba.net
@@ -12894,6 +12923,7 @@ makeitopen.com
 makeitrealcontest.com
 makemymood.com
 makerepeater.jp
+makersuite.google.com
 makesenseofdata.com
 makeship.com
 makeshop.jp
@@ -13130,6 +13160,7 @@ matome-plus.com
 matome-plus.net
 matrix.org
 matrix.to
+matsuridayo.github.io
 matters.news
 matters.one
 matters.town
@@ -13361,6 +13392,7 @@ metabrainz.org
 metacloud.com
 metacpan.org
 metacritic.com
+metacubex.github.io
 metacubex.one
 metafilter.com
 metallinvestbank.ru
@@ -15002,6 +15034,7 @@ niusnews.com
 nivod.tv
 nivodi.tv
 nivodz.com
+nix-community.github.io
 nix-community.org
 nix.dev
 nix.store
@@ -15063,6 +15096,10 @@ norton.com
 norvikbank.ru
 nos.nl
 note.com
+notebook.google
+notebook.google.com
+notebooklm.google
+notebooklm.google.com
 notegpt.io
 notepad-plus-plus.org
 noticias-rt.com
@@ -15609,12 +15646,18 @@ ootbstudio.co.kr
 op.gg
 op7979.com
 opac-project.eu
+opal.google
+opal.google.com
 open.firstory.me
 openai.com
 openai.com.cdn.cloudflare.net
 openai.org
 openai.qualtrics.com
+openaiapi-site.azureedge.net
+openaiassets.blob.core.windows.net
+openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
+openaicomproductionae4b.blob.core.windows.net
 openaimerge.com
 openamt.com
 openapiplatform.com
@@ -17046,12 +17089,14 @@ privilege.hk
 privilege.tw
 privoxy.org
 prizrak.app
+proactivebackend-pa.googleapis.com
 procopytips.com
 proctoscopeexam.com
 prod-my.games
 prodcontest.com
 prodrive-japan.com
 product.co.jp
+production-openaicom-storage.azureedge.net
 profilemaster.com
 profreeporno.com
 progress.com
@@ -17742,6 +17787,7 @@ ro-blox.com
 ro89.com
 road-crew.com
 roadblocks.com
+robinfrontend-pa.googleapis.com
 roblocks.com
 roblox-api.arkoselabs.com
 roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
@@ -19542,6 +19588,7 @@ steam.ru.qtlglb.com
 steam.tv
 steambroadcast.akamaized.net
 steamcdn-a.akamaihd.net
+steamcloudsweden.blob.core.windows.net
 steamcommunity-a.akamaihd.net
 steamcommunity-a.akamaihd.net.edgesuite.net
 steamcommunity.com
@@ -19563,6 +19610,7 @@ steampowered.com
 steamserver.net
 steamstatic.com
 steamstore-a.akamaihd.net
+steamugcquincy.blob.core.windows.net
 steamunlocked.net
 steamusercontent-a.akamaihd.net
 steamusercontent.com
@@ -19589,6 +19637,7 @@ stileproject.com
 stimorolsex.com
 stin31.ru
 stingrayengine.com
+stitch.withgoogle.com
 stitcher.com
 stlouisbmw.net
 stockagainstphotography.com
@@ -20373,6 +20422,7 @@ threads.net
 threatlabz.com
 thri.xxx
 thrixxx.com
+throneproj.github.io
 throughnightsfire.com
 thtmod1.com
 thuhole.com
@@ -20502,17 +20552,26 @@ time-e-b.nist.gov
 time-e-g.nist.gov
 time-e-wwv.nist.gov
 time-messenger.ru
+time.apple.com
+time.asia.apple.com
 time.aws.com
 time.cloudflare.com
 time.com
+time.euro.apple.com
 time.facebook.com
+time.google.com
 time.gov
 time.nist.gov
 time.nrc.ca
+time.windows.com
 time1.facebook.com
+time1.google.com
 time2.facebook.com
+time2.google.com
 time3.facebook.com
+time3.google.com
 time4.facebook.com
+time4.google.com
 time5.facebook.com
 timefxapp.com
 timerbank.ru
@@ -20782,6 +20841,7 @@ trithucvn.org
 trixhentai.com
 trmini.com
 troisrivieresmini.com
+trojan-gfw.github.io
 tronscan.org
 tropictube.com
 trouw.nl
@@ -22695,6 +22755,7 @@ wibes.com
 wibes.ru
 widberri.ru
 widberris.ru
+wide-youtube.l.google.com
 widgets.stripst.com
 wieldberris.ru
 wife-home-videos.com
@@ -23478,6 +23539,7 @@ xt.com
 xt.pub
 xtapes.to
 xtegvk.xyz
+xtls.github.io
 xtom.au
 xtom.com
 xtom.de
@@ -24111,7 +24173,11 @@ youskbe.com
 youtooz.com
 youtrack.cloud
 youtrannytube.com
+youtube-ui.l.google.com
+youtube.googleapis.com
 youtubecisco.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
 youversion.com
 youversionapi.com
 youwin.com
