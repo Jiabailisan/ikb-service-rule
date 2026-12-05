@@ -32,6 +32,8 @@ Other 基于 `geolocation-!cn`，补充 Spotify、Telegram、YouTube 和 `catego
 
 域名输出按完整主机名精确匹配设计，根域名不代表其子域。上游 `+.` 后缀条目仅输出基础域名，不自动枚举子域；显式子域完整保留。Apple 合并上游 AppleCN 的已知主机名。
 
+上游分类含少量单标签条目（如 `google`、`apple`），部分 iKuai 固件会以「参数错误」拒绝整批规则。生成时已过滤此类条目并记录在 manifest，避免单条无效数据导致整组分片写入失败。
+
 ## 自动更新
 
 - 每日 **05:15（UTC+8）** 更新，支持 GitHub Actions 手动运行。
