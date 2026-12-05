@@ -1,6 +1,6 @@
 # ikb-service-rule
 
-适用于 [iKuai Bypass](https://github.com/joyanhui/ikuai-bypass) 的域名与 IP 订阅，统一采用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 数据，每日自动更新。
+适用于 [iKuai Bypass](https://github.com/joyanhui/ikuai-bypass) 的域名与 IP 订阅，主要采用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 数据，结合历史兼容基线与直连清单，每日自动更新。
 
 ## 域名订阅
 
@@ -12,6 +12,7 @@
 | Microsoft | Microsoft 服务域名 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/microsoft.txt) |
 | Apple | Apple 服务域名 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/apple.txt) |
 | Other | 其他海外服务及相关依赖，涵盖社交、影音、AI 等 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/other.txt) |
+| Direct | 国内软件镜像、Docker／GitHub 加速服务、公共 Tracker 和手工 PT 域名 | [订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/direct.txt) |
 
 Other 基于 `geolocation-!cn`，补充 Spotify、Telegram、YouTube 和 `category-ai-!cn`，与三个独立服务组按完整域名精确去重。
 
@@ -52,6 +53,12 @@ python scripts/build.py
 感谢 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 及其上游项目。规则数据遵循相应上游许可与归属要求。
 ## 直连表维护
 
-编辑 `overrides/mirrors-direct.txt`（镜像站）与 `overrides/trackers-direct.txt`（Tracker），每行一个完整主机名，支持 # 注释。仅填写域名，避免加入URL、路径和passkey。提交后Actions自动生成 [Direct订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/direct.txt)，并从四个代理组中精确移除同名域名。镜像清单收录国内高校和云厂商软件镜像及包仓库。Tracker每日从 https://cf.trackerslist.com/all.txt 提取完整主机名，与手工补充合并。只发布域名，不发布announce路径；字面IPv4/IPv6单独记录在manifest，域名订阅不处理这些地址。公共Tracker列表不保证涵盖私有PT Tracker，可在手工清单补充域名。
+- [镜像清单](overrides/mirrors-direct.txt)：国内高校、云厂商、包仓库，以及面向国内访问的 Docker／GitHub 加速域名。
+- [PT 补充清单](overrides/trackers-direct.txt)：手工维护 PT 站点与 Tracker 主机名。
+- [公共 Tracker 源](https://cf.trackerslist.com/all.txt)：每日自动提取域名，与手工清单合并。
 
-旧代理域名基线保存在 `baseline/proxy.txt`，包含已核验的GFW与MyBypass有效条目快照；缺失项自动补入Other。异常的-del标记单独记录在来源清单。构建校验所有基线域名都保留在代理表或显式Direct中，避免覆盖回退。主分类和IP仍跟随MetaCubeX，历史基线作为兼容补充。
+每行填写一个完整主机名，支持 `#` 注释。Tracker 仅保存主机名，announce 路径和 passkey 不入表；字面 IP 单独记录在 manifest。Direct 从四个代理组中精确移除同名域名。
+
+在 IKB 中将 Direct 订阅设置到直连出口，其余四组设置到所需分流出口，名称使用裸名称即可。
+
+历史兼容域名保存在 [基线](baseline/proxy.txt)，每次构建检查其完整保留于代理组或显式 Direct 中。
