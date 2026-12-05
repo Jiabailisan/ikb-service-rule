@@ -80,8 +80,8 @@
       "expected_chunks_3000": 9
     },
     "direct": {
-      "domains": 132,
-      "sha256": "102dda81bcaac3a82d45e76f7f125ef657a41043671e74ba5c1aaddf31d05668",
+      "domains": 157,
+      "sha256": "e37ec269da7e87c805b294ae6607861285ab469e8ceadd083f1569c5625035f4",
       "expected_chunks_3000": 1
     }
   },
@@ -217,7 +217,7 @@
     ]
   },
   "direct_policy": {
-    "domains": 132,
+    "domains": 157,
     "match": "exact",
     "precedence": "removed from every proxy group"
   },

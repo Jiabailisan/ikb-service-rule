@@ -21,3 +21,11 @@ mirrors.sustech.edu.cn
 # Domestic package registries
 registry.npmmirror.com
 npmmirror.com
+# Docker registry mirrors for mainland access
+docker.m.daocloud.io
+# GitHub download accelerators; includes legacy explicit exceptions
+mirror.ghproxy.com
+ghproxy.net
+kkgithub.com
+ghfast.top
+gh-proxy.com
