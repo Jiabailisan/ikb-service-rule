@@ -1,0 +1,21 @@
+import importlib.util,pathlib,unittest
+p=pathlib.Path(__file__).resolve().parents[1]/'scripts'/'build.py'
+s=importlib.util.spec_from_file_location('build',p); b=importlib.util.module_from_spec(s); s.loader.exec_module(b)
+class ParserTests(unittest.TestCase):
+ def test_normalize(self): self.assertEqual(b.parse('# c\n+.Example.COM\nexample.com # c\nchrome\n'),{'example.com','chrome'})
+ def test_reject_syntax(self):
+  for v in ['DOMAIN-SUFFIX,example.com','regexp:.*','*.example.com','<html>','-bad.example','a..com','a_b.com','']:
+   with self.subTest(v=v),self.assertRaises(ValueError): b.parse(v)
+ def test_suffix_boundary(self):
+  self.assertTrue(b.covered('a.google.com',{'google.com'}))
+  self.assertTrue(b.covered('google.com',{'google.com'}))
+  self.assertFalse(b.covered('notgoogle.com',{'google.com'}))
+class IPTests(unittest.TestCase):
+ def test_split_and_collapse(self):
+  d=b.parse_ips('1.2.0.0/25\n1.2.0.128/25\n2001:db8::/32\n')
+  self.assertEqual([str(x) for x in d[4]],['1.2.0.0/24'])
+  self.assertEqual(len(d[6]),1)
+ def test_bad_network(self):
+  for value in ['','1.2.3.4/24','not-a-network']:
+   with self.subTest(value=value),self.assertRaises(ValueError): b.parse_ips(value)
+if __name__=='__main__': unittest.main()

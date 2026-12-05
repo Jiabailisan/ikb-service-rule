@@ -1,0 +1,203 @@
+{
+  "upstream_commit": "1f909239a05c9c90b69ec153dfdd20477b9aba44",
+  "sources": {
+    "google": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/google.list",
+      "sha256": "be2f436562ad03c8b2315585b269a0328137a48cd84ec3e6cec93849d724cdef"
+    },
+    "microsoft": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/microsoft.list",
+      "sha256": "52356ec302f23cd8df95a4282399187967f2847029faa3ee85b1588fc4000618"
+    },
+    "apple": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/apple.list",
+      "sha256": "d6956f2ab76f1885a2f215b2e5f9a41b2f2c651a88288c583f4739e70d4f6188"
+    },
+    "geolocation-!cn": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/geolocation-!cn.list",
+      "sha256": "df7da0682b6f9a6f0ed65166a6def3a860f98ba9bd145228fd371128dcf987e7"
+    },
+    "spotify": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/spotify.list",
+      "sha256": "cc8ae18677b29c1b741ab47332f3696defe9b059d9a9a8763d7bcb5e28a53076"
+    },
+    "telegram": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/telegram.list",
+      "sha256": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329"
+    },
+    "category-ai-!cn": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/category-ai-!cn.list",
+      "sha256": "f726d44ce9b4017c6c2906282a25c894525c4f8f022a1c6d90c9c91d041d7313"
+    },
+    "category-games": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/category-games.list",
+      "sha256": "2f53721d83830dff81767ec00ff9bee6b0e6f82faa01669a336abf63b393f7da"
+    },
+    "category-entertainment": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/category-entertainment.list",
+      "sha256": "8ce69be79c287b80f1e134b11416d6c90aa0047bea6b6b73ac10e5383f3bbb3c"
+    },
+    "youtube": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/youtube.list",
+      "sha256": "e95f241fa4357918fc1066390c352aad750b571ddea15e3421d30c84e947ac10"
+    },
+    "ip-cn": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geoip/cn.list",
+      "sha256": "c8c0d7ac806521426e5cd9a8d328b354269768e015e4c3c54af6eddb6da408b0"
+    },
+    "ip-google": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geoip/google.list",
+      "sha256": "2b85e12ffed3773d70dced4960a8ced05b63b06988809965c204b5cd694f9f47"
+    },
+    "ip-telegram": {
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geoip/telegram.list",
+      "sha256": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181"
+    }
+  },
+  "outputs": {
+    "google": {
+      "domains": 1053,
+      "sha256": "1ec5380b0f7b09d2ec1cca4dcac9b569888bdab2bee38271b6287d68c17b8ff7",
+      "expected_chunks_3000": 1
+    },
+    "microsoft": {
+      "domains": 758,
+      "sha256": "fd070a5bc3d6b11ef973e47da94499382613e96f97679407dc17104b85a5cc52",
+      "expected_chunks_3000": 1
+    },
+    "apple": {
+      "domains": 1670,
+      "sha256": "908f0bca38ddcd0e442aba2b86c2c4afb7b40f49b88697dce2d71ad9f8ab6c76",
+      "expected_chunks_3000": 1
+    },
+    "other": {
+      "domains": 24387,
+      "sha256": "016bc7118409c96a372a4e79cf32be44d347c6f30dab05977b1e456eaaa0e8da",
+      "expected_chunks_3000": 9
+    }
+  },
+  "coverage_audit": {
+    "spotify": {
+      "source_domains": 28,
+      "missing_from_base": 0,
+      "added_examples": [],
+      "merged_into_other": true
+    },
+    "telegram": {
+      "source_domains": 21,
+      "missing_from_base": 0,
+      "added_examples": [],
+      "merged_into_other": true
+    },
+    "category-ai-!cn": {
+      "source_domains": 227,
+      "missing_from_base": 2,
+      "added_examples": [
+        "browser-intake-datadoghq.com",
+        "openai.qualtrics.com"
+      ],
+      "merged_into_other": true
+    },
+    "category-games": {
+      "source_domains": 1081,
+      "missing_from_base": 232,
+      "added_examples": [
+        "123u.com",
+        "17173.com",
+        "17173cdn.com",
+        "1y.com",
+        "1ycdn.com",
+        "3304399.com",
+        "3304399.net",
+        "37.com",
+        "37.com.cn",
+        "37wan.net",
+        "37wanimg.com",
+        "3839.com",
+        "3839apk.com",
+        "3839app.com",
+        "3839app.net",
+        "3839img.com",
+        "3839pay.com",
+        "3839pic.com",
+        "3839vc.com",
+        "3839video.com"
+      ],
+      "merged_into_other": false
+    },
+    "category-entertainment": {
+      "source_domains": 2161,
+      "missing_from_base": 39,
+      "added_examples": [
+        "ads-pixiv.net",
+        "amazonprimevideo.cn",
+        "amazonprimevideo.com.cn",
+        "bluearchive-cn.com",
+        "client-update.queniuqe.com",
+        "csgo.com.cn",
+        "csgo.wmsj.cn",
+        "dl.steam.clngaa.com",
+        "dota2.com.cn",
+        "dota2.wmsj.cn",
+        "dungeonkeeper.cn",
+        "dungeonkeeper.com.cn",
+        "gog.qtlglb.com",
+        "gstore.val.manlaxy.com",
+        "leagueoflegends.cn",
+        "legendofzelda.cn",
+        "legendofzelda.com.cn",
+        "lpl.com.cn",
+        "lv.queniujq.cn",
+        "mariokart.cn"
+      ],
+      "merged_into_other": false
+    },
+    "youtube": {
+      "source_domains": 178,
+      "missing_from_base": 0,
+      "added_examples": [],
+      "merged_into_other": true
+    }
+  },
+  "note": "Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Other excludes dedicated suffixes; not a default route.",
+  "ip_outputs": {
+    "cn-v4.txt": {
+      "cidrs": 4133,
+      "sha256": "6c6455d12d8aa7e36cfb123a55bfdaa5dbd8e165a01f74b748ae9288a66a72f7",
+      "empty_family": false
+    },
+    "cn-v6.txt": {
+      "cidrs": 1269,
+      "sha256": "768deb83e8c469cbb1787a80b7b60c8e26af62627b8b46156a0e9ad355808c9c",
+      "empty_family": false
+    },
+    "google-v4.txt": {
+      "cidrs": 3026,
+      "sha256": "f488eb19f35754e08bd68940a323d8563f5c3aaac8b447377c754a0e6ad60020",
+      "empty_family": false
+    },
+    "google-v6.txt": {
+      "cidrs": 3762,
+      "sha256": "4881c14155509be3871d068824a86f6e7f134e157a85428ea015510d4eeef0e1",
+      "empty_family": false
+    },
+    "telegram-v4.txt": {
+      "cidrs": 8,
+      "sha256": "06cc07c538a5d9da8fe7f27f325621cf56ea89fe4928199a62f32a05056d1476",
+      "empty_family": false
+    },
+    "telegram-v6.txt": {
+      "cidrs": 4,
+      "sha256": "eb9da4fe13d1c6cd9a83044b542bcbabc78abe57058349ea0c0ab0784d8d2b4f",
+      "empty_family": false
+    }
+  },
+  "ip_overlap": {
+    "cn-google-v4": 0,
+    "cn-telegram-v4": 0,
+    "google-telegram-v4": 0,
+    "cn-google-v6": 0,
+    "cn-telegram-v6": 0,
+    "google-telegram-v6": 0
+  }
+}
