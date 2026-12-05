@@ -1,2 +1,23 @@
-# Mirror hostnames, one exact hostname per line.
-# Add only public hostnames; no URLs or credentials.
+# Domestic software mirrors. Exact hostnames only.
+# Tsinghua TUNA
+mirrors.tuna.tsinghua.edu.cn
+pypi.tuna.tsinghua.edu.cn
+# USTC
+mirrors.ustc.edu.cn
+pypi.mirrors.ustc.edu.cn
+# Alibaba Cloud
+mirrors.aliyun.com
+# Huawei Cloud
+repo.huaweicloud.com
+mirrors.huaweicloud.com
+# Tencent Cloud
+mirrors.cloud.tencent.com
+# SJTU / BFSU / NJU / SUSTech
+mirror.sjtu.edu.cn
+mirrors.sjtug.sjtu.edu.cn
+mirrors.bfsu.edu.cn
+mirrors.nju.edu.cn
+mirrors.sustech.edu.cn
+# Domestic package registries
+registry.npmmirror.com
+npmmirror.com

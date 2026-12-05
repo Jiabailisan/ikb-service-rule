@@ -20,6 +20,13 @@ class ParserTests(unittest.TestCase):
   proxy={'example.com','api.example.com'}; direct={'api.example.com'}
   self.assertEqual(proxy-direct,{'example.com'})
   with self.assertRaises(ValueError): b.parse('https://tracker.example/announce?passkey=secret')
+class TrackerTests(unittest.TestCase):
+ def test_extract(self):
+  domains,ips=b.parse_trackers('udp://tracker.example.com:6969/announce\nhttps://tracker.example.com/announce\nudp://[2001:db8::1]:80/announce\nhttp://1.2.3.4:80/announce')
+  self.assertEqual(domains,{'tracker.example.com'})
+  self.assertEqual(ips,{'1.2.3.4','2001:db8::1'})
+ def test_reject_credentials(self):
+  with self.assertRaises(ValueError): b.parse_trackers('http://user:password@tracker.example/announce')
 class IPTests(unittest.TestCase):
  def test_split_and_collapse(self):
   d=b.parse_ips('1.2.0.0/25\n1.2.0.128/25\n2001:db8::/32\n')
