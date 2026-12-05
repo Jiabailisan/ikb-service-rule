@@ -1,0 +1,2 @@
+# Mirror hostnames, one exact hostname per line.
+# Add only public hostnames; no URLs or credentials.

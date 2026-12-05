@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '15 21 * * *'
   push:
-    paths: ['scripts/**', 'tests/**', '.github/workflows/update.yml']
+    paths: ['scripts/**', 'tests/**', 'overrides/**', 'baseline/**', '.github/workflows/update.yml']
 permissions:
   contents: write
 concurrency:

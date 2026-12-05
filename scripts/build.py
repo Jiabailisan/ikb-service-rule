@@ -3,7 +3,7 @@ import ipaddress, concurrent.futures, hashlib, json, os, pathlib, re, urllib.req
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 BASE='https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/'
 LABEL=re.compile(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?')
-def parse(text):
+def parse(text, allow_empty=False):
     out=set()
     for line in text.splitlines():
         s=line.split('#',1)[0].strip().lower()
@@ -12,7 +12,7 @@ def parse(text):
         if len(s)>253 or not all(LABEL.fullmatch(x) for x in s.split('.')):
             raise ValueError('Unsupported rule syntax: '+repr(s))
         out.add(s)
-    if not out: raise ValueError('Empty feed')
+    if not out and not allow_empty: raise ValueError('Empty feed')
     return out
 def covered(domain,owners):
     # IKB matches explicit hostnames; parents do not cover children.
@@ -52,18 +52,27 @@ def build():
         audit[n]['merged_into_other']=n not in ['category-games','category-entertainment']
         if audit[n]['merged_into_other']: base_other.update(sets[n])
     sets['other']={d for d in base_other if not covered(d,owners)}
+    baseline=parse((ROOT/'baseline/proxy.txt').read_text())
+    direct=set().union(*(parse((ROOT/'overrides'/name).read_text(),allow_empty=True) for name in ['mirrors-direct.txt','trackers-direct.txt']))
+    before=set().union(*(sets[n] for n in services+['other']))
+    additions=baseline-before
+    sets['other'].update(additions)
+    for n in services+['other']: sets[n].difference_update(direct)
+    sets['direct']=direct
+    missing=baseline-(set().union(*(sets[n] for n in services+['other']))|direct)
+    if missing: raise ValueError('Legacy coverage regression: '+repr(sorted(missing)))
     output=ROOT/'rules'; output.mkdir(exist_ok=True)
     records={}
-    for n in services+['other']:
+    for n in services+['other','direct']:
         data=''.join(x+'\n' for x in sorted(sets[n])).encode()
-        if not data: raise ValueError('Empty output '+n)
+        if not data and n!='direct': raise ValueError('Empty output '+n)
         old=output/(n+'.txt')
         if old.exists():
             oldcount=len(old.read_text().splitlines())
             if oldcount and len(sets[n])<oldcount*0.7:
                 raise ValueError('Feed shrank >30%; manual review required: '+n)
         records[n]={'domains':len(sets[n]),'sha256':hashlib.sha256(data).hexdigest(),'expected_chunks_3000':(len(sets[n])+2999)//3000}
-    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'domain_match_mode':'exact','source_semantics':{n:{'exact_rows':sum(1 for line in raw[n].decode().splitlines() if line.strip() and not line.strip().startswith(('#','+.'))),'suffix_rows_degraded':sum(1 for line in raw[n].decode().splitlines() if line.strip().startswith('+.'))} for n in names},'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.'}
+    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'legacy_baseline':{'total':len(baseline),'added_to_other':len(additions),'missing':sorted(missing),'explicit_direct':len(baseline&direct)},'direct_policy':{'domains':len(direct),'match':'exact','precedence':'removed from every proxy group'},'domain_match_mode':'exact','source_semantics':{n:{'exact_rows':sum(1 for line in raw[n].decode().splitlines() if line.strip() and not line.strip().startswith(('#','+.'))),'suffix_rows_degraded':sum(1 for line in raw[n].decode().splitlines() if line.strip().startswith('+.'))} for n in names},'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.'}
     ipdir=output/'ip'; ipdir.mkdir(exist_ok=True)
     ipsets={n:parse_ips(raw['ip-'+n].decode()) for n in ['cn','google','telegram']}
     # Validate every family before publishing any IP file. Empty IPv6 is explicit.
@@ -73,7 +82,7 @@ def build():
             oldcount=len(target.read_text().splitlines()) if target.exists() else 0
             if oldcount and len(nets)<oldcount*.7: raise ValueError('IP shrink >30% '+str(target))
     # Validate all inputs before replacing any output. Only a successful workflow commits.
-    for n in services+['other']:
+    for n in services+['other','direct']:
         path=output/(n+'.txt'); temp=output/(n+'.txt.new')
         temp.write_text(''.join(x+chr(10) for x in sorted(sets[n]))); os.replace(temp,path)
     manifest['ip_outputs']={}

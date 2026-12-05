@@ -14,6 +14,12 @@ class ParserTests(unittest.TestCase):
   owners={'github.com'}
   other={'github.com','api.github.com','assets.api.github.com'}
   self.assertEqual({d for d in other if not b.covered(d,owners)},{'api.github.com','assets.api.github.com'})
+ def test_empty_override(self):
+  self.assertEqual(b.parse('# empty',allow_empty=True),set())
+ def test_direct_exact(self):
+  proxy={'example.com','api.example.com'}; direct={'api.example.com'}
+  self.assertEqual(proxy-direct,{'example.com'})
+  with self.assertRaises(ValueError): b.parse('https://tracker.example/announce?passkey=secret')
 class IPTests(unittest.TestCase):
  def test_split_and_collapse(self):
   d=b.parse_ips('1.2.0.0/25\n1.2.0.128/25\n2001:db8::/32\n')

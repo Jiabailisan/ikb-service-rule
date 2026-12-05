@@ -75,9 +75,14 @@
       "expected_chunks_3000": 1
     },
     "other": {
-      "domains": 24453,
-      "sha256": "3428b2be25018c34be777f7223ba522d9ff1479efd3292e19e88854c883099d8",
+      "domains": 24596,
+      "sha256": "0cae97417ca0f85886a188b6e96948e45b27ac8a9817752d97fd738b3287cee9",
       "expected_chunks_3000": 9
+    },
+    "direct": {
+      "domains": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_chunks_3000": 0
     }
   },
   "coverage_audit": {
@@ -191,6 +196,17 @@
       ],
       "merged_into_other": true
     }
+  },
+  "legacy_baseline": {
+    "total": 4488,
+    "added_to_other": 143,
+    "missing": [],
+    "explicit_direct": 0
+  },
+  "direct_policy": {
+    "domains": 0,
+    "match": "exact",
+    "precedence": "removed from every proxy group"
   },
   "domain_match_mode": "exact",
   "source_semantics": {

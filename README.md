@@ -50,3 +50,8 @@ python scripts/build.py
 ## 来源
 
 感谢 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 及其上游项目。规则数据遵循相应上游许可与归属要求。
+## 直连表维护
+
+编辑 `overrides/mirrors-direct.txt`（镜像站）与 `overrides/trackers-direct.txt`（Tracker），每行一个完整主机名，支持 # 注释。仅填写域名，避免加入URL、路径和passkey。提交后Actions自动生成 [Direct订阅](https://raw.githubusercontent.com/Jiabailisan/ikb-service-rule/main/rules/direct.txt)，并从四个代理组中精确移除同名域名。初始列表为空，填写后再接入IKB的Direct直连规则。
+
+旧代理域名基线保存在 `baseline/proxy.txt`，包含已核验的GFW与MyBypass有效条目快照；缺失项自动补入Other。异常的-del标记单独记录在来源清单。构建校验所有基线域名都保留在代理表或显式Direct中，避免覆盖回退。主分类和IP仍跟随MetaCubeX，历史基线作为兼容补充。

@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "gfw": {
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt",
+      "sha256": "9ecf59b7bebada66f0d03e08a16e4705a9c99856cdb3bb546a3b3016063c9d3e"
+    },
+    "mybypass": {
+      "url": "https://raw.githubusercontent.com/joyanhui/ikuai-bypass/main/private/bypass-domain-list.txt",
+      "sha256": "ec6f179c838c1e8033e48a23be87ebda84d56a69d93cfd932db6a53ebd92271a"
+    }
+  },
+  "excluded_markers": [
+    "dl.google.com-del"
+  ]
+}

@@ -1,0 +1,2 @@
+# Tracker hostnames, one exact hostname per line.
+# Never include announce paths or passkeys.
