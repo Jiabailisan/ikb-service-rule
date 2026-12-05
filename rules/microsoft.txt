@@ -46,7 +46,6 @@ azcrmc.cn
 azk8s.cn
 aznbcontent.cn
 aztask.cn
-azure
 azure-api.cn
 azure-api.net
 azure-apihub.cn
@@ -129,7 +128,6 @@ bethesda.net
 bethesdagamestudios.com
 bethsoft.com
 binads.com
-bing
 bing.com
 bing.com.cn
 bing.net
@@ -274,7 +272,6 @@ gotcosmos.com
 graphengine.io
 hdinsightservices.cn
 hololens.com
-hotmail
 hotmail.co
 hotmail.com
 hotmail.eu
@@ -328,7 +325,6 @@ meetyourdevices.com
 mepn.com
 mgmt-azure-api.cn
 microbit.org
-microsoft
 microsoft-falcon.io
 microsoft-give.com
 microsoft-int.com
@@ -535,7 +531,6 @@ ocsp.microsoft.com
 octocaptcha.com
 oemsoc.download.prss.microsoft.com
 oemsocuat.download.prss.microsoft.com
-office
 office.com
 office.net
 office365-net.cn
@@ -549,9 +544,7 @@ officemkt.download.prss.microsoft.com
 officemktuat.download.prss.microsoft.com
 officeplus.cn
 officewebapps.cn
-onedrive
 onedrive.com
-onedriveupdater
 onenote.com
 onenote.net
 oneocsp.microsoft.com
@@ -633,7 +626,6 @@ sharepoint.com
 sharepointonline.com
 shell.cdn.office.net
 signalr.net
-skype
 skype-edf.akadns.net
 skype.com
 skype.net
@@ -715,7 +707,6 @@ vz.download.prss.microsoft.com
 wbd.ms
 what-fan.net
 windbg.download.prss.microsoft.com
-windows
 windows-int.net
 windows.com
 windows.net
@@ -734,7 +725,6 @@ winhec.com
 winhec.net
 www.microsoft.com
 xamarin.com
-xbox
 xbox.co
 xbox.com
 xbox.eu

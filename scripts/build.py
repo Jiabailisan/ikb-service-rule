@@ -65,6 +65,8 @@ def build():
         audit[n]['merged_into_other']=n not in ['category-games','category-entertainment']
         if audit[n]['merged_into_other']: base_other.update(sets[n])
     sets['other']={d for d in base_other if not covered(d,owners)}
+    firmware_filtered={n:sorted(d for d in sets[n] if '.' not in d) for n in services+['other']}
+    for n in services+['other']: sets[n]={d for d in sets[n] if '.' in d}
     baseline=parse((ROOT/'baseline/proxy.txt').read_text())
     direct=set().union(*(parse((ROOT/'overrides'/name).read_text(),allow_empty=True) for name in ['mirrors-direct.txt','trackers-direct.txt']))
     tracker_url='https://cf.trackerslist.com/all.txt'
@@ -89,7 +91,7 @@ def build():
             if oldcount and len(sets[n])<oldcount*0.7:
                 raise ValueError('Feed shrank >30%; manual review required: '+n)
         records[n]={'domains':len(sets[n]),'sha256':hashlib.sha256(data).hexdigest(),'expected_chunks_3000':(len(sets[n])+2999)//3000}
-    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'legacy_baseline':{'total':len(baseline),'added_to_other':len(additions),'missing':sorted(missing),'explicit_direct':len(baseline&direct)},'tracker_source':{'url':tracker_url,'sha256':hashlib.sha256(tracker_raw).hexdigest(),'domains':len(tracker_domains),'literal_ips':sorted(tracker_ips)},'direct_policy':{'domains':len(direct),'match':'exact','precedence':'removed from every proxy group'},'domain_match_mode':'exact','source_semantics':{n:{'exact_rows':sum(1 for line in raw[n].decode().splitlines() if line.strip() and not line.strip().startswith(('#','+.'))),'suffix_rows_degraded':sum(1 for line in raw[n].decode().splitlines() if line.strip().startswith('+.'))} for n in names},'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.'}
+    manifest={'upstream_commit':commit,'sources':{n:{'url':urls[n],'sha256':hashlib.sha256(raw[n]).hexdigest()} for n in urls},'outputs':records,'coverage_audit':audit,'legacy_baseline':{'total':len(baseline),'added_to_other':len(additions),'missing':sorted(missing),'explicit_direct':len(baseline&direct)},'tracker_source':{'url':tracker_url,'sha256':hashlib.sha256(tracker_raw).hexdigest(),'domains':len(tracker_domains),'literal_ips':sorted(tracker_ips)},'direct_policy':{'domains':len(direct),'match':'exact','precedence':'removed from every proxy group'},'firmware_filtered_single_labels':firmware_filtered,'domain_match_mode':'exact','source_semantics':{n:{'exact_rows':sum(1 for line in raw[n].decode().splitlines() if line.strip() and not line.strip().startswith(('#','+.'))),'suffix_rows_degraded':sum(1 for line in raw[n].decode().splitlines() if line.strip().startswith('+.'))} for n in names},'note':'Bare domain conversion; exact/suffix distinctions flattened. Validate firmware matching semantics. Exact-host deduplication only; suffix rules emit their base hostname without enumerating subdomains.'}
     ipdir=output/'ip'; ipdir.mkdir(exist_ok=True)
     ipsets={n:parse_ips(raw['ip-'+n].decode()) for n in ['cn','google','telegram']}
     # Validate every family before publishing any IP file. Empty IPv6 is explicit.

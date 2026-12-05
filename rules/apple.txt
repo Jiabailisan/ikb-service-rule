@@ -84,7 +84,6 @@ appl4e.com
 appla.com
 appldnld.apple.com
 appldnld.g.aaplimg.com
-apple
 apple-appstore.cn
 apple-cloudkit.com
 apple-darwin.com

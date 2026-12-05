@@ -35,7 +35,6 @@ alt7-mtalk.google.com
 alt8-mtalk.google.com
 analytics-alv.google.com
 analytics.google.com
-android
 android.com
 android.googlesource.com
 androidify.com
@@ -165,7 +164,6 @@ campuslondon.com
 certificate-transparency.org
 charlestonroadregistry.com
 checkin.gstatic.com
-chrome
 chrome.com
 chromebook.com
 chromecast.com
@@ -210,7 +208,6 @@ dartpad.dev
 dartsearch-cn.net
 dartsearch.net
 dataliberation.org
-dclk
 debug.com
 debugproject.com
 deepmind.com
@@ -274,7 +271,6 @@ g1.gstatic.com
 g2.gstatic.com
 g3.gstatic.com
 gateway.dev
-gbiz
 gcr.io
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
@@ -292,9 +288,7 @@ ggpht.cn
 ggpht.com
 gipscorp.com
 gkecnapps.cn
-gle
 globaledu.org
-gmail
 gmail.com
 gmodules.com
 go-lang.com
@@ -310,11 +304,9 @@ golang.org
 gonglchuangl.net
 gongyichuangyi.net
 goo.gl
-goog
 googel.com
 googil.com
 googl.com
-google
 google-access.net
 google-analytics-cn.com
 google-analytics.com
@@ -584,7 +576,6 @@ gstaticadssl.l.google.com
 gstaticcnapps.cn
 gsuite.com
 gtm.oasisfeng.com
-guge
 gvt0.com
 gvt1-cn.com
 gvt1.com
@@ -595,7 +586,6 @@ gvt5.com
 gvt6.com
 gvt7.com
 gvt9.com
-hangout
 haplorrhini.com
 hdrplusdata.org
 hey.boo
@@ -640,7 +630,6 @@ mtalk4.google.com
 near.by
 nest.com
 new.day
-nexus
 nomulus.foo
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
@@ -873,17 +862,14 @@ x.company
 x.team
 xn--9kr7l.com
 xn--9trs65b.com
-xn--flw351e
 xn--flw351e.com
 xn--ggle-55da.com
 xn--gogl-0nd52e.com
 xn--gogl-1nd42e.com
 xn--ngstr-lra8j.com
 xn--p8j9a0d9c9a.xn--q9jyb4c
-xn--qcka1pmc
 xplr.co
 youtu.be
-youtube
 youtube-nocookie.com
 youtube.ae
 youtube.al

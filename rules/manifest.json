@@ -60,23 +60,23 @@
   },
   "outputs": {
     "google": {
-      "domains": 1053,
-      "sha256": "1ec5380b0f7b09d2ec1cca4dcac9b569888bdab2bee38271b6287d68c17b8ff7",
+      "domains": 1039,
+      "sha256": "2c3d389a634267e653a943466516d4d6bea8b8f57858d95d904828ca38909fdd",
       "expected_chunks_3000": 1
     },
     "microsoft": {
-      "domains": 758,
-      "sha256": "fd070a5bc3d6b11ef973e47da94499382613e96f97679407dc17104b85a5cc52",
+      "domains": 748,
+      "sha256": "2700532e1322c53de23630688932e4773f17cd7c3eef63c89d004ae28c60076e",
       "expected_chunks_3000": 1
     },
     "apple": {
-      "domains": 1671,
-      "sha256": "4f68e2b64293abd5388637e51962f5d4ed405af3d9fa51fdbe890a7481403ea4",
+      "domains": 1670,
+      "sha256": "fcad4bf219b96abc1e3183e1d57ef4bdff3ab0b2488b56279b751228bd2e96d4",
       "expected_chunks_3000": 1
     },
     "other": {
-      "domains": 24596,
-      "sha256": "0cae97417ca0f85886a188b6e96948e45b27ac8a9817752d97fd738b3287cee9",
+      "domains": 24546,
+      "sha256": "33033df527b212d7e58c958b3d2e94732f056847700251b5b498b7a7b0525e8a",
       "expected_chunks_3000": 9
     },
     "direct": {
@@ -220,6 +220,91 @@
     "domains": 157,
     "match": "exact",
     "precedence": "removed from every proxy group"
+  },
+  "firmware_filtered_single_labels": {
+    "google": [
+      "android",
+      "chrome",
+      "dclk",
+      "gbiz",
+      "gle",
+      "gmail",
+      "goog",
+      "google",
+      "guge",
+      "hangout",
+      "nexus",
+      "xn--flw351e",
+      "xn--qcka1pmc",
+      "youtube"
+    ],
+    "microsoft": [
+      "azure",
+      "bing",
+      "hotmail",
+      "microsoft",
+      "office",
+      "onedrive",
+      "onedriveupdater",
+      "skype",
+      "windows",
+      "xbox"
+    ],
+    "apple": [
+      "apple"
+    ],
+    "other": [
+      "adult",
+      "amazon",
+      "aws",
+      "bbc",
+      "bloomberg",
+      "bmw",
+      "bridgestone",
+      "canon",
+      "cern",
+      "cisco",
+      "dell",
+      "flickr",
+      "fox",
+      "gmo",
+      "godaddy",
+      "gucci",
+      "hbo",
+      "hkt",
+      "hsbc",
+      "ibm",
+      "imdb",
+      "intuit",
+      "java",
+      "kindle",
+      "mini",
+      "mit",
+      "nhk",
+      "nico",
+      "nike",
+      "oracle",
+      "panasonic",
+      "pccw",
+      "playstation",
+      "porn",
+      "samsung",
+      "sky",
+      "softbank",
+      "sony",
+      "target",
+      "volvo",
+      "walmart",
+      "weather",
+      "weatherchannel",
+      "xn--cckwcxetd",
+      "xn--cg4bki",
+      "xn--jlq480n2rg",
+      "yahoo",
+      "yamaxun",
+      "yandex",
+      "zappos"
+    ]
   },
   "domain_match_mode": "exact",
   "source_semantics": {
