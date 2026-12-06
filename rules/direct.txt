@@ -62,6 +62,7 @@ retracker.hotplug.ru
 retracker01-msk-virt.corbina.net
 seedpeer.net
 stairs.lat
+static.nyap2p.com
 su-data.com
 t.213891.xyz
 t.hdhome.org
@@ -73,9 +74,9 @@ t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
+tr.abir.ga
 tr.burnabyhighstar.com
 tr.nyacat.pw
-tr3.ysagin.top
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -97,10 +98,11 @@ tracker.ducks.party
 tracker.edkj.club
 tracker.evergarden.uk
 tracker.farted.net
+tracker.fastpeer.top
 tracker.filemail.com
-tracker.flatuslifir.is
 tracker.fnix.net
 tracker.foreverpirates.co
+tracker.gcrenwp.top
 tracker.gmi.gd
 tracker.hdarea.club
 tracker.hdsky.me
@@ -131,7 +133,6 @@ tracker.skynetcloud.site
 tracker.skyts.net
 tracker.startwork.cv
 tracker.t-rb.org
-tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
@@ -149,6 +150,7 @@ tracker2.dler.org
 tracker2.itzmx.com
 tracker3.itzmx.com
 tracker4.itzmx.com
+tycho.sytes.net
 v2.iperson.xyz
 v6tracker.m-team.cc
 v6tracker.m-team.io

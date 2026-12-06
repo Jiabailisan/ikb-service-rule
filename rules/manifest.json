@@ -80,8 +80,8 @@
       "expected_chunks_3000": 9
     },
     "direct": {
-      "domains": 157,
-      "sha256": "e37ec269da7e87c805b294ae6607861285ab469e8ceadd083f1569c5625035f4",
+      "domains": 159,
+      "sha256": "3e4b038394b180d68e87924b32da0a5b334d50fa3e2415a6c63fc963bda017c2",
       "expected_chunks_3000": 1
     }
   },
@@ -205,8 +205,8 @@
   },
   "tracker_source": {
     "url": "https://cf.trackerslist.com/all.txt",
-    "sha256": "5b724d2e91e4541e014d91c98813536a90d01500b247ccef5bac0bf96c55cffc",
-    "domains": 117,
+    "sha256": "3219f249949535ecda128771632af49036edf0213aff2d50aed77f03c87dd857",
+    "domains": 119,
     "literal_ips": [
       "207.241.226.111",
       "207.241.231.226",
@@ -217,7 +217,7 @@
     ]
   },
   "direct_policy": {
-    "domains": 157,
+    "domains": 159,
     "match": "exact",
     "precedence": "removed from every proxy group"
   },
