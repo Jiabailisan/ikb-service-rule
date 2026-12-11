@@ -77,8 +77,8 @@ torrentsmd.com
 tr.abiir.top
 tr.btube3.com
 tr.burnabyhighstar.com
-tr.highstar.shop
 tr.nyacat.pw
+tr3.ysagin.top
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -101,7 +101,6 @@ tracker.evergarden.uk
 tracker.farted.net
 tracker.fastpeer.top
 tracker.filemail.com
-tracker.flatuslifir.is
 tracker.fnix.net
 tracker.foreverpirates.co
 tracker.gcrenwp.top
@@ -158,6 +157,5 @@ v2.iperson.xyz
 v6tracker.m-team.cc
 v6tracker.m-team.io
 whybother.torrentonline.cc
-www.all4nothin.net
 www.pttime.org
 www.wareztorrent.com
