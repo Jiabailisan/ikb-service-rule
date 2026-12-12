@@ -20,7 +20,6 @@ hdatmos.club
 hidden.torrentonline.cc
 ht.therarbg.to
 ipv4announce.sktorrent.eu
-ipv6.govt.hu
 kame.gay
 kamept.com
 kkgithub.com
@@ -98,7 +97,6 @@ tracker.dler.org
 tracker.ducks.party
 tracker.edkj.club
 tracker.evergarden.uk
-tracker.farted.net
 tracker.fastpeer.top
 tracker.filemail.com
 tracker.fnix.net
@@ -111,7 +109,6 @@ tracker.ilibr.org
 tracker.internetwarriors.net
 tracker.ixuexi.click
 tracker.jdx3.org
-tracker.k.vu
 tracker.kuroy.me
 tracker.m-team.cc
 tracker.m-team.io
