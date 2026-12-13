@@ -1754,6 +1754,7 @@ anthropic.com
 anthropic.team
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antiphishing.nl
 antiphishing.ru
 antiwave.net
@@ -17434,6 +17435,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwen.ai
+qwen.com
 qwenlm.ai
 qysg.cc
 qysg7.buzz
