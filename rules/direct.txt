@@ -10,6 +10,7 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 docker.m.daocloud.io
+edgev.duckdns.org
 evan.im
 exodus.desync.com
 explodie.org
@@ -17,6 +18,7 @@ gh-proxy.com
 ghfast.top
 ghproxy.net
 hdatmos.club
+hidden.torrentonline.cc
 ht.therarbg.to
 ipv4announce.sktorrent.eu
 kame.gay
@@ -47,6 +49,8 @@ open.stealth.si
 open.tracker.cl
 open.tracker.ink
 opentor.org
+opentracker.lain.moscow
+opentracker2.lain.moscow
 p4p.arenabg.com
 pt.btschool.club
 pt.hdupt.com
@@ -75,7 +79,6 @@ tr.abir.ga
 tr.btube3.com
 tr.burnabyhighstar.com
 tr.nyacat.pw
-tr3.ysagin.top
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -83,7 +86,6 @@ tracker.004430.xyz
 tracker.23794.top
 tracker.7471.top
 tracker.aburaya.live
-tracker.alt.cx
 tracker.augrains.com
 tracker.bittor.pw
 tracker.bunk.im
@@ -109,6 +111,7 @@ tracker.internetwarriors.net
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kuroy.me
+tracker.linvk.com
 tracker.m-team.cc
 tracker.m-team.io
 tracker.mywaifu.best
@@ -140,6 +143,7 @@ tracker.willy.pro
 tracker.wintersakura.net
 tracker.xn--djrq4gl4hvoi.top
 tracker.yume-hatsuyuki.moe
+tracker.zhuqiy.com
 tracker.zhuqiy.dgj055.icu
 tracker1.520.jp
 tracker1.itzmx.com
@@ -148,6 +152,7 @@ tracker2.itzmx.com
 tracker3.itzmx.com
 tracker4.itzmx.com
 tycho.sytes.net
+udp.tracker.linvk.com
 v2.iperson.xyz
 v6tracker.m-team.cc
 v6tracker.m-team.io
