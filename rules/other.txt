@@ -15718,6 +15718,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaifoundation.org
 openaimerge.com
 openamt.com
 openapi-quote.longbridge.cn
@@ -20026,6 +20027,7 @@ t21ipau.nikkei.co.jp
 t66y.com
 taa-usa.org
 taaze.tw
+tabbit.ai
 taboola.com
 tabooporn.tv
 tabooporns.com
