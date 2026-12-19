@@ -10,6 +10,7 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 docker.m.daocloud.io
+edgev.duckdns.org
 evan.im
 exodus.desync.com
 explodie.org
@@ -76,9 +77,7 @@ torrentsmd.com
 tr.abiir.top
 tr.abir.ga
 tr.btube3.com
-tr.burnabyhighstar.com
 tr.nyacat.pw
-tr3.ysagin.top
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -111,7 +110,6 @@ tracker.internetwarriors.net
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kuroy.me
-tracker.linvk.com
 tracker.m-team.cc
 tracker.m-team.io
 tracker.mywaifu.best
@@ -125,7 +123,6 @@ tracker.opentrackr.org
 tracker.openwebtorrent.com
 tracker.peerfect.org
 tracker.playground.ru
-tracker.plx.im
 tracker.pmman.tech
 tracker.pterclub.com
 tracker.qingwapt.org
@@ -153,9 +150,6 @@ tracker2.dler.org
 tracker2.itzmx.com
 tracker3.itzmx.com
 tracker4.itzmx.com
-tycho.sytes.net
-udp.tracker.linvk.com
-v2.iperson.xyz
 v6tracker.m-team.cc
 v6tracker.m-team.io
 whybother.torrentonline.cc
