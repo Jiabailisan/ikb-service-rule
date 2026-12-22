@@ -4,6 +4,7 @@
 admin.52ywp.com
 anime-tracker.aruku.kro.kr
 announce.augrains.com
+archive.torrentonline.cc
 bittorrent-tracker.e-n-c-r-y-p-t.net
 bt1.archive.org
 bt2.archive.org
@@ -16,7 +17,6 @@ gh-proxy.com
 ghfast.top
 ghproxy.net
 hdatmos.club
-hidden.torrentonline.cc
 ht.therarbg.to
 ipv4announce.sktorrent.eu
 kame.gay
@@ -69,12 +69,12 @@ t.overflow.biz
 t.pthome.net
 t1.hloli.org
 t1.itrus.su
-t1.torrentstream.org
 t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.abir.ga
+tr.burnabyhighstar.com
+tr.highstar.shop
 tr.nyacat.pw
 tr3.ysagin.top
 tr4ck3r.duckdns.org
@@ -107,7 +107,6 @@ tracker.hdarea.club
 tracker.hdsky.me
 tracker.ilibr.org
 tracker.internetwarriors.net
-tracker.iperson.xyz
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kuroy.me
@@ -135,7 +134,6 @@ tracker.startwork.cv
 tracker.t-rb.org
 tracker.theoks.net
 tracker.torrent.eu.org
-tracker.torrents.observer
 tracker.transfur.org
 tracker.tryhackx.org
 tracker.vectahosting.eu
@@ -154,5 +152,6 @@ tracker4.itzmx.com
 v6tracker.m-team.cc
 v6tracker.m-team.io
 whybother.torrentonline.cc
+www.all4nothin.net
 www.pttime.org
 www.wareztorrent.com
