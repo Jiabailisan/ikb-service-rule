@@ -2,6 +2,7 @@
 1.tracker.eu.org
 1337.abcvg.info
 admin.52ywp.com
+anime-tracker.aruku.kro.kr
 announce.augrains.com
 archive.torrentonline.cc
 bittorrent-tracker.e-n-c-r-y-p-t.net
@@ -9,7 +10,6 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 docker.m.daocloud.io
-edgev.duckdns.org
 evan.im
 exodus.desync.com
 explodie.org
@@ -76,7 +76,6 @@ torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
 tr.abir.ga
-tr.burnabyhighstar.com
 tr.nyacat.pw
 tr3.ysagin.top
 tr4ck3r.duckdns.org
