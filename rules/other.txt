@@ -1066,7 +1066,6 @@ ahvideosexe.com
 ahxxx.club
 ai-bank.ru
 ai-sdk.dev
-ai.dev
 ai.google.dev
 ai.meta.com
 ai7995.site
@@ -1406,6 +1405,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 alkasir.com
 all-sex-links.com
 all3dsexpics.com
@@ -3027,6 +3028,7 @@ binance.us
 binance.vision
 binanceapi.com
 binancecnt.com
+binancefuture.com
 binanceru.net
 binancezh.be
 binancezh.biz
@@ -5757,6 +5759,7 @@ delltechcenter.com
 delltechnologies.com
 delltechnologiescapital.com
 delltechnologiesworld.com
+delta-dubbing.online
 deltacredit.ru
 deluxe.com.hk
 delvenetworks.com
@@ -17689,6 +17692,7 @@ redditmedia.com
 redditspace.com
 redditstatic.com
 redditstatus.com
+reddituploads.com
 redfaptube.com
 redgifs.com
 redhat.com
@@ -21691,6 +21695,7 @@ ventureswell.com
 veporn.com
 vepornhd.club
 veporno.net
+vercel-analytics.com
 vercel-dns.com
 vercel-insights.com
 vercel-status.com
@@ -21700,6 +21705,7 @@ vercel.blog
 vercel.com
 vercel.dev
 vercel.events
+vercel.link
 vercel.live
 vercel.pub
 vercel.sh
