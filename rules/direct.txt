@@ -9,7 +9,6 @@ bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
 docker.m.daocloud.io
-edgev.duckdns.org
 evan.im
 exodus.desync.com
 explodie.org
@@ -75,7 +74,6 @@ t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
-tr.abir.ga
 tr.nyacat.pw
 tr3.ysagin.top
 tr4ck3r.duckdns.org
@@ -90,6 +88,7 @@ tracker.bluefrog.pw
 tracker.bunk.im
 tracker.cn.nyaa.net
 tracker.corpscorp.online
+tracker.cyberia.is
 tracker.dhitechnical.com
 tracker.dler.com
 tracker.dler.org
@@ -153,6 +152,5 @@ tracker4.itzmx.com
 v6tracker.m-team.cc
 v6tracker.m-team.io
 whybother.torrentonline.cc
-www.2600.com
 www.pttime.org
 www.wareztorrent.com
