@@ -882,17 +882,21 @@ adpl.org.hk
 adporn.cc
 adpornu.xyz
 ads-api.duolingo.com
+ads-api.tiktok.com
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
 ads-media.wildberries.ru
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads.dahlmessenger.com
 ads.icq.com
 ads.mozilla.org
 ads.rustore.ru
 ads.sber.ru
+ads.tiktok.com
 ads.viqeo.tv
 ads.vk.com
 ads.vk.ru
@@ -1717,6 +1721,7 @@ analscreen.com
 analtime.org
 analvids.com
 analytics-adv.ozon.ru
+analytics-sg.tiktok.com
 analytics-stage.wildberries.ru
 analytics.cloud.unity3d.com
 analytics.facebook.com
@@ -2510,7 +2515,6 @@ azbukainterneta.ru
 aziani.com
 azirevpn.com
 aznude.com
-azurecr.io
 b-cdn.net
 b-eroland.net
 b-ok.africa
@@ -9261,7 +9265,6 @@ goofind.com
 google-analytics-suite.ozon.ru
 google.ac
 google.af
-google.ai
 google.com.nf
 google.eu
 google.gp
@@ -14530,6 +14533,7 @@ namethatporn.com
 namethatpornad.com
 namu.wiki
 nan-net.com
+nano.org
 nanopool.org
 nantobank.co.jp
 nanyang.com
@@ -19654,6 +19658,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.ru
@@ -19691,6 +19696,8 @@ stats.dev.telega.info
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 statsmakemecry.com
 statuspage.io
 staxus.com
@@ -21515,6 +21522,7 @@ usocial.pro
 ustibetcommittee.org
 ustream.tv
 utdstc.com
+utopia.cool
 utopianpal.com
 uug22.com
 uug23.com
@@ -22212,6 +22220,7 @@ vmwsalesrewards.com
 vmwservices.com
 vmwxw.com
 vnanchoi.ca
+vneshtbank.ru
 vnet.link
 vnware.net
 voa.gov
